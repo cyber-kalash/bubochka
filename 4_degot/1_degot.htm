@@ -9,6 +9,47 @@
 <meta charset="utf-8"/>
 <meta name="theme-color" content="#80397b"/>
 <link href="../template/favicon.ico" rel="shortcut icon" type="image/x-icon"/>
+<style>	
+   .credit_r { text-align: right; font-size: 0.9em; opacity: 0.7; margin-top: 0.5em; 
+  }
+.row {
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+.row p { margin: 0; }
+.yt-button {
+  margin-left: auto;
+  text-align: center;
+}
+.yt-button {
+  background: #80397b;
+  color: #fff;
+  padding: 0.6em 1.2em;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.yt-button:hover { background: #5f2559; }
+
+@media (max-width: 1280px) {
+  .row {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .yt-button {
+    align-self: center;
+    width: 85%;
+    box-sizing: border-box;
+    margin: 0 0 0.6em 0;
+    padding: 0.5em 1em;
+    font-size: 0.8em;
+    text-align: center;
+    white-space: nowrap;
+  }
+}
+</style>
 <style media="print">
     body #main-content,
     body #main-content p,
@@ -154,8 +195,13 @@
 <p>Два клика. Позиция закрыта. Прибыль зафиксирована.</p>
 <p>За окном Кремниевая долина живёт своей жизнью. Инвесторы несут деньги в дёготь. Маск открывает вторую пресс-конференцию про квантовые флуктуации. Тайлер Фишман повышает целевую цену до $1200.</p>
 <p>А двое допивают кофе.</p>
-<p>Ручки чистые.</p>
+<div class="row">
+  <p>Ручки чистые.</p>
+  <a class="yt-button" href="https://youtu.be/czomHa2x79A" target="_blank" rel="noopener">▶ Смотреть видео</a>
+</div>
 <p style="text-align:center;"><b>Конец.</b></p>
+<p class="credit_r">Реализовано при помощи Клода</p>
+<img alt="Комикс" class="centered-image" src="images/16_07_2026.png"/>
   </article>
 </main>
 </div>
