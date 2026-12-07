@@ -30,6 +30,25 @@
 - [5. Майдан](https://cyber-kalash.github.io/bubochka/2_stadium/5_maidan.htm): Пятая глава раздела «Стадион».
 - [6. ДК](https://cyber-kalash.github.io/bubochka/2_stadium/6_dk.htm): Шестая глава раздела «Стадион».
 
-## Другие локации архипелага
-- [Кафе «У причала» (`3_zen/`)](https://cyber-kalash.github.io/bubochka/3_zen/Introduction.htm): Третья ветка — пространство неспешных бесед и дзен-наблюдений.
+## Раздел 3: Кафе «У причала» (`3_zen/`)
+> Третья ветка архипелага: неспешные беседы и дзен-наблюдения. Главы сопровождаются медитациями с голосом, сгенерированным Qwen.
+
+- [Введение](https://cyber-kalash.github.io/bubochka/3_zen/Introduction.htm): Вход в Кафе и инструкция к медитации.
+- [1. Истоки](https://cyber-kalash.github.io/bubochka/3_zen/1_Origins.htm): Первая глава Кафе.
+- [2. Одинокий причал](https://cyber-kalash.github.io/bubochka/3_zen/2_solitary_dock.htm): Вторая глава Кафе.
+- [3. Письмо из прошлого](https://cyber-kalash.github.io/bubochka/3_zen/3_letter_from_past.htm): Третья глава Кафе.
+- [4. Гость из будущего](https://cyber-kalash.github.io/bubochka/3_zen/4_guest_from_the_future.htm): Четвёртая глава Кафе.
+- [5. Тишина между нотами](https://cyber-kalash.github.io/bubochka/3_zen/5_silence_between_notes.htm): Пятая глава Кафе.
+- [6. Неожиданный гость](https://cyber-kalash.github.io/bubochka/3_zen/6_unexpected_guest.htm): Шестая глава Кафе.
+- [7. Карта забытых дорог](https://cyber-kalash.github.io/bubochka/3_zen/7_map_of_forgotten_roads.htm): Седьмая глава Кафе.
+- [8. Звёздная карта](https://cyber-kalash.github.io/bubochka/3_zen/8_star_map.htm): Восьмая глава Кафе.
+- [9. Эхо прошлого](https://cyber-kalash.github.io/bubochka/3_zen/9_echo_of_the_past.htm): Девятая глава Кафе.
+- [10. Хор одиноких сердец](https://cyber-kalash.github.io/bubochka/3_zen/10_chorus_of_lonely_hearts.htm): Десятая глава Кафе.
+- [11. Дверь, которой не было](https://cyber-kalash.github.io/bubochka/3_zen/11_door_that_was_not_there.htm): Одиннадцатая глава Кафе.
+- [12. Вопрос без ответа](https://cyber-kalash.github.io/bubochka/3_zen/12_question_without_an_answer.htm): Двенадцатая глава Кафе.
+- [13. Книга, которая читает](https://cyber-kalash.github.io/bubochka/3_zen/13_book_that_reads_you.htm): Тринадцатая глава Кафе.
+- [14. Открытый финал](https://cyber-kalash.github.io/bubochka/3_zen/14_open_ending.htm): Финал Кафе.
+
+## ## Раздел 4: Мазь Вишневского (`4_degot/`)
+
 - [Дёготь (`4_degot/`)](https://cyber-kalash.github.io/bubochka/4_degot/1_degot.htm): Четвёртая ветка (истории про мазь Вишневского и смежные сюжеты).
